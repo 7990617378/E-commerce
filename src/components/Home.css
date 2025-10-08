@@ -1,0 +1,229 @@
+body {
+    color: rgb(12, 12, 12);
+    background-color: rgb(110, 157, 158);
+    padding: 0px;
+    margin: 0px;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.data {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    border-radius: 20px;
+    margin: 30px;
+    /* width: 200px; */
+    text-align: center;
+    padding: 10px;
+    transition-duration: 1s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.data:hover {
+    transform: scale(1.1);
+}
+
+.data img {
+    transition-duration: 1s;
+}
+
+.data:hover img {
+    transform: scale(1.2);
+}
+
+.data .cart-btn {
+    background-color: rgb(108, 108, 248);
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+.data .cart-btn:hover {
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.btn-div {
+    display: flex;
+    gap: 10px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.home{
+    display: flex;
+}
+
+.incr-decr {
+    font-weight: bold;
+    width: 40px;
+    height: auto;
+    background-color: rgb(108, 108, 248);
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+}
+
+.incr-decr:hover {
+    border: 3px solid black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 30px;
+    position: sticky;
+    top: 0;
+    background-color: rgb(190, 225, 226);
+}
+
+.navbar a {
+    text-decoration: none;
+    border: 2px;
+    padding: 7px 15px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.navbar a:hover {
+    background-color: rgb(200, 197, 213);
+}
+
+.navbar h3 {
+    position: absolute;
+    right: 20px;
+    margin: 0;
+}
+
+.nav-like{
+    background: none;
+    cursor: pointer;
+    border: none;
+    font-size: 24px;
+    color: red;
+}
+
+.buynow {
+    background-color: rgb(108, 108, 248);
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    margin-left: 650px;
+    cursor: pointer;
+}
+
+.buynow:hover {
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.buyform {
+    display: grid;
+    width: 200px;
+    margin: 20px;
+    gap: 10px;
+    border: 1px solid black;
+    padding: 20px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    border-radius: 15px;
+    margin-left: 550px;
+    margin-top: 150px;
+}
+
+.buyform input {
+    padding: 10px;
+}
+
+.buytbl {
+    margin-left: 450px;
+    margin-top: 10px;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.buytbl td,
+tr {
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.sub {
+    background-color: rgb(108, 108, 248);
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    width: 150px;
+    margin-left: 20px;
+}
+
+.sub:hover {
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.back {
+    background-color: rgb(108, 108, 248);
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    width: 150px;
+    margin-left: 600px;
+    margin-top: 20px;
+}
+
+.back:hover {
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.pay {
+    margin-left: 550px;
+}
+
+.pay a {
+    margin-left: 20px;
+
+}
+
+.like {
+    background: none;
+    cursor: pointer;
+    border: none;
+    font-size: 24px;
+    margin-right: 25px;
+}
+.like.liked{   
+    color: red;
+}
+
+.like.unliked{
+    color: black;
+}
+
+.nav-search{
+    background: none;
+    cursor: pointer;
+    border: none;
+    font-size: 24px;
+}
+
+.search{
+    width: 98%;
+    margin: 20px;
+    border: 2px solid;
+    border-radius: 5px;
+    font-size: 20px;
+}
